@@ -1,0 +1,11 @@
+#LangChain Core 
+langChain
+langchain-core
+
+#Google Gemini Integration
+langchain-google-genai
+python-dotenv
+google-generativeai
+
+#LnagGraph
+langgraph
